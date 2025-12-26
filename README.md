@@ -1,1 +1,3 @@
-# Pol-tica-financiera-en-el-periodo-1880-1899
+# Política-financiera-en-el-periodo-1880-1899
+Las características monetarias del período que transcurre durante las dos últimas décadas del siglo xix las constituye el hecho de que entre 1880 y 1890 el oro fue casi completamente sustraído a la circulación y sustituido por el papel moneda depreciado, cuyo valor metálico fue sumamente fluctuante; el país desarrollaba en esos años un vasto programa de incorporación de capital extranjero en dimensiones mayores a su capacidad económica; y por último el balance comercial registrado durante esa década que fue permanentemente negativo, cambió bruscamente de signo en la de los 1890, luego de la crisis experimentada por un sector de la banca británica estrechamente vinculado a la Argentina.
+
